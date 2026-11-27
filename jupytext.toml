@@ -1,0 +1,7 @@
+# SPDX-License-Identifier: AGPL-3.0-only
+# Copyright (C) 2026 Giles Hall
+
+# three_dots.py and three_dots.ipynb are one notebook: the script is its text, the notebook the same with its pictures. Saving either writes both.
+formats = "ipynb,py:percent"
+notebook_metadata_filter = "-all"
+cell_metadata_filter = "-all"
