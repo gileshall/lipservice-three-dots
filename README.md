@@ -6,6 +6,8 @@ A one-minute film. Four painted portraits in a candle-lit room sing an Elizabeth
 writing to someone and getting a single letter back. This repository makes all of it, from the
 written score to the mp4.
 
+[Watch it on YouTube](https://www.youtube.com/watch?v=pzVukagRDQM).
+
 ![Nine moments of the film](pictures/film.jpg)
 
 It was made with three programs, and each does one thing.
